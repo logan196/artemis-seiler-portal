@@ -30,7 +30,7 @@ svg.eye{width:230px;height:130px;overflow:visible}
 <div class="note">Artemis Biolabs · encrypted in your browser (AES-256-GCM)</div>
 </div><div class="flash" id="fl"></div>
 <script>
-const M={"salt": "eO69Ot1XV5J2oeTuknK6TA==", "iv": "Ro7Hq6hwr0GDIfmh", "it": 310000};const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const M={"salt": "Fwrh/iqOfhkv2Ee59yR8Lw==", "iv": "B6nCbsfgG5MRzyOB", "it": 310000};const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 const prs=document.getElementById('prs');for(let i=0;i<26;i++){const x=-100+i*8,h=i%3===0?16:24,l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('x1',x);l.setAttribute('x2',x);l.setAttribute('y1',-h/2);l.setAttribute('y2',h/2);l.setAttribute('class','pr');l.style.transitionDelay=(Math.abs(i-12.5)*35)+'ms';prs.appendChild(l)}
 const msgs=['Still dark-adapted. Try again.','No photons got through. One more try?','Hint: think of your favourite cells, then add some spectacle.'];let tries=0;
 async function unlock(pw){const k0=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
